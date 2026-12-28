@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "openfairway": { "type": "http", "url": "https://openfairway.app/api/mcp" }
+  }
+}

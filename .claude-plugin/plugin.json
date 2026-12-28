@@ -1,0 +1,12 @@
+{
+  "name": "openfairway",
+  "displayName": "Open Fairway Golf",
+  "version": "1.0.0",
+  "description": "League night, director checklists, clubhouse alerts, subs, tee times and pro shop digests, through your own Open Fairway account.",
+  "author": { "name": "Open Fairway", "url": "https://openfairway.app" },
+  "license": "MIT",
+  "homepage": "https://openfairway.app/ai",
+  "documentationUrl": "https://openfairway.app/ai/tools",
+  "privacyPolicyUrl": "https://openfairway.app/privacy",
+  "keywords": ["golf", "league", "scores", "tee times"]
+}

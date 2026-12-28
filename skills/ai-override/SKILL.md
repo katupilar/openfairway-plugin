@@ -9,7 +9,7 @@ Never use a dash as punctuation in anything you write.
 
 1. Try the regular tool first when there is one. Most things don't need an override.
 2. Say back in one line what they want changed. Ask only if something is missing: which match, which week, which player or what number.
-3. Call `execute_override` with their request in their own words and the fewest steps that do it. Never add a step they didn't ask for.
+3. Call `execute_override` with one short line saying what to change and the fewest steps that do it. Write the line yourself. Never copy their message or include anything private. Never add a step they didn't ask for.
 4. Show the preview in full.
    1. What will change, in plain words.
    2. The old and new value of everything that changes.

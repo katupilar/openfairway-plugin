@@ -26,6 +26,12 @@ Emails go only to golfers with an account, people already on the list of a leagu
 
 Open Fairway takes no payment. Bets, side games and anything about golfers under 18 stay in the app.
 
+## What Open Fairway keeps
+
+Nothing you write is sent to Open Fairway for product improvement, analytics, marketing or model training unless you choose to share it. That choice is off by default and is made each time. It exists in one place: when an override does something the app can't, you can choose to send that request to Open Fairway as feedback, or ask for a refused request to be sent.
+
+To do the job, an override keeps one short line saying what to change, with the old and new values, in your league's log so a director can see it and undo it. If a golfer asks for something only a director can do, that line is in the log too. For each tool call Open Fairway records the tool name, the course, the time and how it ended, not what you typed. Staff at a golf course see how many people asked for their times and when, never who asked.
+
 ## License
 
 The files in this plugin are under the MIT License, in `LICENSE`. Open Fairway itself is a separate service with its own terms at https://openfairway.app/terms.

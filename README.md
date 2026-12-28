@@ -4,7 +4,7 @@ Golf leagues and tee times from your AI assistant, through your own Open Fairway
 
 ## Install
 
-Download https://openfairway.app/openfairway-plugin.zip and add it as a plugin in Claude. The first time a skill needs your account, Claude opens Open Fairway so you can sign in and choose what it may do. You can change that or disconnect any time in Open Fairway under Me, AI assistants.
+Add Open Fairway Golf from the plugin directory in Claude. The first time a skill needs your account, Claude opens Open Fairway so you can sign in and choose what it may do. You can change that or disconnect any time in Open Fairway under Me, AI assistants.
 
 ## Skills
 
@@ -16,7 +16,7 @@ Download https://openfairway.app/openfairway-plugin.zip and add it as a plugin i
 | tee-time-concierge | Golfers | "Find us a time Saturday." |
 | pro-shop-digest | Course staff | "Give me this week's digest." |
 | ai-override | Golfers and directors | "The app won't let me do this. Do it anyway." |
-| weekly-routines | Everyone | "Send me the brief every Monday morning." |
+| weekly-routines | Everyone | "What do I schedule to get the brief every Monday?" |
 
 ## What it can and can't do
 
@@ -25,6 +25,10 @@ You can only do what your Open Fairway account can do. A golfer acts on their ow
 Emails go only to golfers with an account, people already on the list of a league or tournament you run, or one person you name for a tournament invite. League and tournament emails say which league or tournament they are from. Golfers with an account can turn them off by subject, and Open Fairway then skips them. No tool takes a list of email addresses or phone numbers.
 
 Open Fairway takes no payment. Bets, side games and anything about golfers under 18 stay in the app.
+
+## What it runs
+
+The plugin is written instructions and one connection, to https://openfairway.app/api/mcp, which you sign in to yourself. It has no scripts, hooks or packages. It doesn't install anything else, change settings, or create scheduled tasks. The weekly routines skill only gives you words to copy. No information goes from the plugin to any other service.
 
 ## What Open Fairway keeps
 

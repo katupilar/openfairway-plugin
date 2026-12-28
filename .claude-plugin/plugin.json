@@ -1,8 +1,8 @@
 {
   "name": "openfairway",
   "displayName": "Open Fairway Golf",
-  "version": "1.0.4",
-  "description": "League night, director checklists, clubhouse alerts, subs, tee times and pro shop digests, through your own Open Fairway account.",
+  "version": "1.0.5",
+  "description": "League night, director checklists, clubhouse alerts, subs, tee times and pro shop digests, through your own Open Fairway account. Its tools can send messages and invites, post to your league, book and cancel tee times and lessons, change or delete league and tournament details, and add or remove league directors. They never pay or move money.",
   "author": { "name": "Open Fairway", "url": "https://openfairway.app" },
   "license": "MIT",
   "homepage": "https://openfairway.app/ai",
